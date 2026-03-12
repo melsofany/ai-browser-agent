@@ -1,5 +1,13 @@
 {
   "version": "7",
   "dialect": "mysql",
-  "entries": []
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1773285589379,
+      "tag": "0000_public_raza",
+      "breakpoints": true
+    }
+  ]
 }
