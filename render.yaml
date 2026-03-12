@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: ai-browser-agent
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python main.py
+    envVars:
+      - key: PORT
+        value: 8000
+      - key: LOG_LEVEL
+        value: INFO
+      - key: BROWSER_HEADLESS
+        value: "true"
+      - key: API_HOST
+        value: 0.0.0.0
